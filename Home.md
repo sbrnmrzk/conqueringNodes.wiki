@@ -1,8 +1,21 @@
 # Group/team formation, responsibility and contribution of each member
-1. Nur Sabrina Mohd Marzuki (17133400/1)
-2. Keshvine a/p Selventhiran (17081622/1)
-3. Muhammad Amin bin Mohd Din (17184491/1)
-4. Muhammad Fariz Rizal Bin Shaharum (17127981/1)
+## Team members
+| No |              Name                 |  Matric no  | Responsibilities | 
+|----|-----------------------------------|-------------| -----------------|
+| 1. | Nur Sabrina Binti Mohd Marzuki    | 17133400/1  |Distribute tasks to team members|
+| 2. | Keshvine a/p Selventhiran         | 17081622/1  ||
+| 3. | Muhammad Amin bin Mohd Din        | 17184491/1  ||
+| 4. | Muhammad Fariz Rizal Bin Shaharum | 17127981/1  ||
+
+## Contribution
+**Nur Sabrina Binti Mohd Marzuki**
+* Initialize repository and wiki.
+
+**Keshvine a/p Selventhiran**
+
+**Muhammad Amin bin Mohd Din**
+
+**Muhammad Fariz Rizal Bin Shaharum**
 
 #  Project planning
 
