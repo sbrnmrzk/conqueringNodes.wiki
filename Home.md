@@ -16,6 +16,7 @@
 **Muhammad Amin bin Mohd Din**
 
 **Muhammad Fariz Rizal Bin Shaharum**
+* Stylize of wiki
 
 #  Project planning
 
