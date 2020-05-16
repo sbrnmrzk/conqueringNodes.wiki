@@ -39,7 +39,7 @@
 * Java
 * JavaFX (GUI)
 * Github (Version control and documentation)
-* Trello (Project management and planning)
+* Trello (Project management and tracking)
 
 #  Progress of project
 Aside from planned progress, you can check our progress on our Trello board: 
