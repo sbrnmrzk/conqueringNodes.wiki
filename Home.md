@@ -28,7 +28,7 @@
 | Initializing of codebase               | 2 days   | 13/05/2020 | 15/05/2020 | Sabrina                              |
 | Refine logic of nodes and edges        | 7 days   | 16/05/2020 | 22/05/2020 | Fariz<br>Amin                        |
 | Add input handler                      | 7 days   | 16/05/2020 | 22/05/2020 | Sabrina                              |
-| Record demo (Week 9 )                  | 1 day    | 12/06/2020 | 12/06/2020 | Fariz                                |  
+| Record demo (Week 9 )                  | 1 day    | 19/05/2020 | 19/05/2020 | Fariz                                |  
 | Add timer countdown                    | 7 days   | 22/05/2020 | 29/05/2020 | Kesh                                 | 
 | Update GUI to reflect output           | 14 days  | 29/05/2020 | 12/06/2020 | Fariz<br>Amin<br>Kesh<br>Sabrina<br> | 
 | Record demo (Week 12)                  | 1 day    | 12/06/2020 | 12/06/2020 | Amin                                 | 
