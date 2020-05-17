@@ -1,4 +1,4 @@
-| Issue encountered                                                               | Reported by | Solutions/Proposal                                                                                    |
-|---------------------------------------------------------------------------------|-------------|----------------------------------------------------------------------------------------------|
-| Dynamically adding two points into a 2D Array is Impossible                     | Fariz       | Do it all in string, then convert to array in the end of whole connecting the points process |
-| Checking of variable between different threads, not sync-ed with other variable | Fariz       | Run executorservice, will research locking and individual thread connected infos             |
+| Issue encountered                                                               | Reported by | Solutions/Proposal                                                                                    |Notes
+|---------------------------------------------------------------------------------|-------------|----------------------------------------------------------------------------------------------|-----------------------------|
+| Dynamically adding two points into a 2D Array is Impossible                     | Fariz       | Do it all in string, then convert to array in the end of whole connecting the points process |https://trello.com/c/YVCMoNwD|
+| Checking of variable between different threads, not sync-ed with other variable | Fariz       | Run executorservice, will research locking and individual thread connected infos             |https://trello.com/c/fmg4zHpt|
