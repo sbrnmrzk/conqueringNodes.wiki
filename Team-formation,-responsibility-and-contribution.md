@@ -12,6 +12,7 @@
 * Initialize codebase
 
 ## Keshvine a/p Selventhiran
+* Update progress on wiki
 
 ## Muhammad Amin bin Mohd Din
 
