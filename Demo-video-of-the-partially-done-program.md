@@ -14,3 +14,4 @@ Currently in works:
 
 1. Overall GUI for input and output, and beautification.
 2. Timer.
+3. Pretty things, like animation and stuff.
