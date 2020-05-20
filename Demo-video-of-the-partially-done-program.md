@@ -1,1 +1,16 @@
 Short demo video of the partially done program (< 1 minutes)
+
+[https://drive.google.com/file/d/1OuNFb75huflL5vH_EOGJzYPef9ow_omZ/view?usp=sharing](Click here to view our video)
+
+Notes:
+
+For our program, we have already worked on:
+
+1. Randomization of nodes.
+2. Randomized connection of nodes (to form edge).
+3. Graphs GUI using JavaFX.
+
+Currently in works:
+
+1. Overall GUI for input and output, and beautification.
+2. Timer.
