@@ -1,6 +1,6 @@
 Short demo video of the partially done program (< 1 minutes)
 
-[https://drive.google.com/file/d/1OuNFb75huflL5vH_EOGJzYPef9ow_omZ/view?usp=sharing](Click here to view our video)
+[Click here to view our video!](https://drive.google.com/file/d/1OuNFb75huflL5vH_EOGJzYPef9ow_omZ/view?usp=sharing)
 
 Notes:
 
