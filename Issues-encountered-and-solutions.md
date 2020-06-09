@@ -2,3 +2,4 @@
 |---------------------------------------------------------------------------------|-------------|----------------------------------------------------------------------------------------------|-----------------------------|
 | Dynamically adding two points into a 2D Array is Impossible                     | Fariz       |- Do it all in string, then convert to array in the end of whole connecting the points process<br>- Create a Java object to store the info instead |https://trello.com/c/YVCMoNwD|
 | Checking of variable between different threads, not sync-ed with other variable | Fariz       | Run executorservice, will research locking and individual thread connected infos, using synchronized and volatile variables.             |https://trello.com/c/fmg4zHpt|
+| The structure of the initial git did not allow for FXML formats for GUI | Sabrina | Reinitialize git repo as JavaFXML project. However, this erased the git history of Fariz and Amin. |
