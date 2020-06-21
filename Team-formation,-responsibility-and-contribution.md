@@ -11,13 +11,17 @@
 * Initialize repository and wiki.
 * Initialize codebase
 * Due to problems with generating fxml, I initialized a new git. However, this accidentally removed the commit history of Amin and Fariz's. 
+* Added input
+* Clean up code
 
 ## Keshvine a/p Selventhiran
 * Update progress on wiki
+* Integrated timer
 
 ## Muhammad Amin bin Mohd Din
 * Added working nodes
 * Ensure everything related to nodes are working as intended
+* Ensure no points overlap
 
 ## Muhammad Fariz Rizal Bin Shaharum
 * Stylize of wiki
