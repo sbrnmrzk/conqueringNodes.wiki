@@ -8,12 +8,12 @@ Activities & Outputs
 | Randomized connection of nodes (to form edge)  |
 | Graphs GUI using JavaFX                        |
 | GUI for the input                              |
+| GUI for the output               |
+| Timer                            |
 
 
 | In progress                      |
 | -------------------------------- |
-| GUI for the output               |
-| Timer                            |
 | Animations and extra features    |
 
 ##
