@@ -3,3 +3,4 @@
 | Dynamically adding two points into a 2D Array is Impossible                     | Fariz       |- Do it all in string, then convert to array in the end of whole connecting the points process<br>- Create a Java object to store the info instead |https://trello.com/c/YVCMoNwD|
 | Checking of variable between different threads, not sync-ed with other variable | Fariz       | Run executorservice, will research locking and individual thread connected infos, using synchronized and volatile variables.             |https://trello.com/c/fmg4zHpt|
 | The structure of the initial git did not allow for FXML formats for GUI | Sabrina | Reinitialize git repo as JavaFXML project. However, this erased the git history of Fariz and Amin. |
+| Some of the points are overlapping | Amin | Add algorithm to avoid overlapping | `https://github.com/sbrnmrzk/conqueringNodes/pull/6/commits/30ddc292b6edc5a47997f6b469a91af504987486#diff-86cd11d995318a68f98b3180a4e782f9`|
