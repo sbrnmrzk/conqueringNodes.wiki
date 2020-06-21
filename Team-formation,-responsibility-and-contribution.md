@@ -4,7 +4,7 @@
 | 1. | Nur Sabrina Binti Mohd Marzuki    | 17133400/1  | Team Leader | - Distribute tasks to team members.<br>- Handle GUI and input <br>- Ensure the update of the wiki <br>- Plan team meetings|
 | 2. | Keshvine a/p Selventhiran         | 17081622/1  | Developer   | - Manage the timer part of the project<br>- Update wiki on progress <br>- Test program <br>- Attend team meetings |
 | 3. | Muhammad Amin bin Mohd Din        | 17184491/1  | Developer   | - Manage the generation of points/nodes<br>- Update wiki on progress <br> - Attend meetings|
-| 4. | Muhammad Fariz Rizal Bin Shaharum | 17127981/1  | Developer   | - Manage the generation of points/nodes<br>- Update wiki on progress <br> - Attend meetings|
+| 4. | Muhammad Fariz Rizal Bin Shaharum | 17127981/1  | Developer   | - Manage the generation of edges<br>- Update wiki on progress <br> - Attend meetings|
 
 # Contribution
 ## Nur Sabrina Binti Mohd Marzuki
@@ -16,8 +16,10 @@
 * Update progress on wiki
 
 ## Muhammad Amin bin Mohd Din
-* Added working edges
+* Added working nodes
+* Ensure everything related to nodes are working as intended
 
 ## Muhammad Fariz Rizal Bin Shaharum
 * Stylize of wiki
-* Added working nodes
+* Added working edges
+* Ensure everything related to edges are working as intended
