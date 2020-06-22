@@ -10,9 +10,6 @@ For our program, we have already worked on:
 2. Randomized connection of nodes (to form edge).
 3. Graphs GUI using JavaFX.
 4. Input GUI
+5. Overall GUI for output
+6. Timer.
 
-Currently in works:
-
-1. Overall GUI for output, and beautification.
-2. Timer.
-3. Pretty things, like animation and stuff.
